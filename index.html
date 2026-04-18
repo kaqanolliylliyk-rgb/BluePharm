@@ -1,0 +1,473 @@
+<!doctype html>
+<html lang="sq">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#0b1410" media="(prefers-color-scheme: dark)" />
+    <meta name="theme-color" content="#f6fbf8" media="(prefers-color-scheme: light)" />
+
+    <title>Blue Pharm — Farmacia juaj e besuar në Prishtinë</title>
+    <meta
+      name="description"
+      content="Blue Pharm në Prishtinë — barna, suplemente, këshilla shëndetësore dhe kujdes i besuar. Na vizitoni në Rr. Nebih Gashi, Prishtinë 10000 ose telefononi +383 45 777 333."
+    />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Manrope:wght@300..800&family=DM+Sans:opsz,wght@9..40,400..700&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Kalo te përmbajtja</a>
+
+    <header class="site-header" data-elevate="false">
+      <div class="container header-inner">
+        <a class="brand" href="./index.html" aria-label="Blue Pharm - Faqja kryesore">
+          <span class="brand-mark" aria-hidden="true">
+            <span class="brand-orb"></span>
+            <span class="brand-cross"></span>
+          </span>
+          <span class="brand-text">
+            <span class="brand-name">Blue Pharm</span>
+            <span class="brand-sub">Prishtinë • Farmaci</span>
+          </span>
+        </a>
+
+        <nav class="nav" aria-label="Primary">
+          <a class="nav-link" href="#services">Shërbimet</a>
+          <a class="nav-link" href="#hours">Orari</a>
+          <a class="nav-link" href="#contact">Lokacioni</a>
+          
+        </nav>
+
+        <div class="header-actions">
+          <a class="btn btn--ghost btn--small" href="tel:+38345777333">
+            <span class="btn-icon" aria-hidden="true">☎</span>
+            <span>Thirr shpejt</span>
+          </a>
+          <button class="icon-btn" type="button" aria-label="Open menu" data-menu>
+            <span class="icon-btn__bars" aria-hidden="true"></span>
+          </button>
+        </div>
+      </div>
+
+      <div class="mobile-nav" data-mobile-nav aria-hidden="true">
+        <div class="container mobile-nav__inner">
+          <a class="mobile-link" href="#services" data-close-menu>Shërbimet</a>
+          <a class="mobile-link" href="#hours" data-close-menu>Orari</a>
+          <a class="mobile-link" href="#contact" data-close-menu>Lokacioni</a>
+         
+
+          <div class="mobile-cta">
+            <a class="btn btn--primary" href="tel:+38345777333">Thirr tani</a>
+            <a class="btn btn--secondary" href="#contact" data-close-menu>Merr udhëzime</a>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <main id="main">
+      <section class="hero" aria-label="Hero">
+        <div class="hero-bg" aria-hidden="true">
+          <div class="hero-vignette"></div>
+          <div class="hero-grid"></div>
+          <div class="hero-sheen"></div>
+          <div class="float-layer" data-parallax>
+            <div class="float float--pill" style="--x: 12%; --y: 22%; --d: 16s; --s: 0.9">
+              <div class="shape-pill"></div>
+            </div>
+            <div class="float float--pill" style="--x: 78%; --y: 18%; --d: 18s; --s: 1.05">
+              <div class="shape-pill shape-pill--mint"></div>
+            </div>
+            <div class="float float--icon" style="--x: 18%; --y: 70%; --d: 20s; --s: 1">
+              <svg viewBox="0 0 64 64" role="img" aria-label="Medical cross icon">
+                <path
+                  d="M27 10c0-2.2 1.8-4 4-4h2c2.2 0 4 1.8 4 4v13h13c2.2 0 4 1.8 4 4v2c0 2.2-1.8 4-4 4H37v13c0 2.2-1.8 4-4 4h-2c-2.2 0-4-1.8-4-4V37H14c-2.2 0-4-1.8-4-4v-2c0-2.2 1.8-4 4-4h13V10Z"
+                  fill="currentColor"
+                />
+              </svg>
+            </div>
+            <div class="float float--icon" style="--x: 84%; --y: 72%; --d: 22s; --s: 1.15">
+              <svg viewBox="0 0 64 64" role="img" aria-label="Heart icon">
+                <path
+                  d="M32 56S8 41 8 24c0-7.2 5.7-13 13-13 5.2 0 9.6 2.9 11 7.2C33.4 14 37.8 11 43 11c7.3 0 13 5.8 13 13 0 17-24 32-24 32Z"
+                  fill="currentColor"
+                />
+              </svg>
+            </div>
+            <div class="float float--orb" style="--x: 52%; --y: 35%; --d: 24s; --s: 1.2"></div>
+          </div>
+        </div>
+
+        <div class="container hero-inner">
+          <div class="hero-copy glass">
+            <div class="hero-badge">
+              <span class="dot" aria-hidden="true"></span>
+              <span id="openStatus">Hapur · Mbyllet në 21:00</span>
+            </div>
+            <h1>Farmacia juaj e besuar në Prishtinë</h1>
+            <p>
+              Kujdes profesional me qetësi dhe besim. Barna, suplemente, produkte dermokozmetike dhe
+              këshillim farmaceutik — kur ju nevojitet.
+            </p>
+
+            <div class="hero-cta">
+              <a class="btn btn--primary" href="tel:+38345777333">Thirr tani</a>
+              <a class="btn btn--secondary" href="#contact">Merr udhëzime</a>
+            </div>
+
+            <div class="hero-meta">
+              <div class="meta-chip">
+                <span class="meta-ico" aria-hidden="true">📍</span>
+                <span>Rr. Nebih Gashi, Prishtinë 10000</span>
+              </div>
+              <div class="meta-chip">
+                <span class="meta-ico" aria-hidden="true">📞</span>
+                <span>+383 45 777 333</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="hero-panel">
+            <div class="panel-card glass">
+              <div class="panel-top">
+                <div class="panel-title">
+                  <span class="panel-kicker">Sot</span>
+                  <span class="panel-main" id="todayHours">8:00 – 21:00</span>
+                </div>
+                <div class="panel-chip" id="trustChip">
+                  <span class="panel-chip__shine" aria-hidden="true"></span>
+                  Farmacist i kujdesshëm
+                </div>
+              </div>
+
+              <div class="panel-grid">
+                <div class="stat">
+                  <div class="stat-ico" aria-hidden="true">Rx</div>
+                  <div class="stat-text">
+                    <div class="stat-title">Këshillim</div>
+                    <div class="stat-sub">Diskret & i qartë</div>
+                  </div>
+                </div>
+                <div class="stat">
+                  <div class="stat-ico" aria-hidden="true">💊</div>
+                  <div class="stat-text">
+                    <div class="stat-title">Barna</div>
+                    <div class="stat-sub">Shërbim i shpejtë</div>
+                  </div>
+                </div>
+                <div class="stat">
+                  <div class="stat-ico" aria-hidden="true">🌿</div>
+                  <div class="stat-text">
+                    <div class="stat-title">Suplemente</div>
+                    <div class="stat-sub">Zgjedhje cilësore</div>
+                  </div>
+                </div>
+                <div class="stat">
+                  <div class="stat-ico" aria-hidden="true">🧴</div>
+                  <div class="stat-text">
+                    <div class="stat-title">Dermokozmetikë</div>
+                    <div class="stat-sub">Për lëkurë të ndjeshme</div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="panel-actions">
+                <button class="btn btn--ghost" type="button" data-action="save">
+                  <span class="btn-icon" aria-hidden="true">★</span>
+                  Ruaj lokacionin
+                </button>
+                <button class="btn btn--ghost" type="button" data-action="share">
+                  <span class="btn-icon" aria-hidden="true">⤴</span>
+                  Shpërndaje
+                </button>
+              </div>
+            </div>
+            <div class="panel-shadow" aria-hidden="true"></div>
+          </div>
+        </div>
+      </section>
+
+      <section id="services" class="section">
+        <div class="container">
+          <div class="section-head">
+            <h2>Rreth nesh & Shërbimet</h2>
+            <p>
+              Fokus te siguria dhe besimi: produkte të kontrolluara, këshillim i qartë dhe një përvojë e
+              qetë në farmaci.
+            </p>
+          </div>
+
+          <div class="cards">
+            <a class="card soft-3d card-link" href="./sherbim-barna.html">
+              <div class="card-ico" aria-hidden="true">💊</div>
+              <h3>Barna</h3>
+              <p>Barna pa recetë dhe me recetë (sipas rregullave), me këshillim për përdorim të sigurt.</p>
+              <span class="card-more">Shiko detajet →</span>
+            </a>
+            <a class="card soft-3d card-link" href="./sherbim-ndihma-e-pare.html">
+              <div class="card-ico" aria-hidden="true">🩹</div>
+              <h3>Ndihma e parë & kujdesi</h3>
+              <p>Fasho, dezinfektues, termometra dhe gjërat bazë për shtëpi, punë ose udhëtim.</p>
+              <span class="card-more">Shiko detajet →</span>
+            </a>
+            <a class="card soft-3d card-link" href="./sherbim-suplemente.html">
+              <div class="card-ico" aria-hidden="true">🌿</div>
+              <h3>Suplemente</h3>
+              <p>Vitamina, minerale dhe produkte mirëqenieje — me sugjerime sipas nevojave tuaja.</p>
+              <span class="card-more">Shiko detajet →</span>
+            </a>
+            <a class="card soft-3d card-link" href="./sherbim-keshillim-shendetesor.html">
+              <div class="card-ico" aria-hidden="true">❤</div>
+              <h3>Këshillim shëndetësor</h3>
+              <p>Pyetje për përdorim, ndërveprime, doza dhe rutina të thjeshta — me qetësi dhe diskrecion.</p>
+              <span class="card-more">Shiko detajet →</span>
+            </a>
+            <a class="card soft-3d card-link" href="./sherbim-dermokozmetike.html">
+              <div class="card-ico" aria-hidden="true">🧴</div>
+              <h3>Dermokozmetikë</h3>
+              <p>Kujdes i butë për lëkurë të ndjeshme — produkte të zgjedhura dhe rutinë e thjeshtë.</p>
+              <span class="card-more">Shiko detajet →</span>
+            </a>
+            <a class="card soft-3d card-link" href="./sherbim-higjiene.html">
+              <div class="card-ico" aria-hidden="true">🫧</div>
+              <h3>Higjienë & përditshmëri</h3>
+              <p>Kujdes ditor për familjen — produkte higjiene, kujdes oral dhe artikuj praktikë.</p>
+              <span class="card-more">Shiko detajet →</span>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <section id="hours" class="section section--soft">
+        <div class="container">
+          <div class="section-head">
+            <h2>Orari i punës</h2>
+            <p>I qartë dhe i lehtë për t’u kontrolluar — sidomos në telefon.</p>
+          </div>
+
+          <div class="hours-grid">
+            <div class="glass hours-card">
+              <div class="hours-top">
+                <div>
+                  <div class="kicker">Statusi</div>
+                  <div class="hours-status" id="hoursStatus">Hapur · Mbyllet në 21:00</div>
+                </div>
+                <div class="pill-chip" aria-label="Koha lokale">
+                  <span class="pill-chip__dot" aria-hidden="true"></span>
+                  <span id="localTime">Koha lokale</span>
+                </div>
+              </div>
+
+              <div class="schedule" aria-label="Orari javor">
+                <div class="row" data-day="Mon"><span>Hën</span><span>8:00 – 21:00</span></div>
+                <div class="row" data-day="Tue"><span>Mar</span><span>8:00 – 21:00</span></div>
+                <div class="row" data-day="Wed"><span>Mër</span><span>8:00 – 21:00</span></div>
+                <div class="row" data-day="Thu"><span>Enj</span><span>8:00 – 21:00</span></div>
+                <div class="row" data-day="Fri"><span>Pre</span><span>8:00 – 21:00</span></div>
+                <div class="row" data-day="Sat"><span>Sht</span><span>9:00 – 20:00</span></div>
+                <div class="row" data-day="Sun"><span>Die</span><span>10:00 – 18:00</span></div>
+              </div>
+            </div>
+
+            <div class="glass hours-card">
+              <div class="hours-top">
+                <div>
+                  <div class="kicker">Orë të ngarkuara</div>
+                  <div class="hours-status">Zakonisht</div>
+                </div>
+                <button class="btn btn--ghost btn--small" type="button" data-action="toggle-popular">
+                  Sot
+                </button>
+              </div>
+
+              <div class="chart" role="img" aria-label="Grafiku i orëve të ngarkuara">
+                <div class="bar" style="--h: 22%"><span>9</span></div>
+                <div class="bar" style="--h: 35%"><span>10</span></div>
+                <div class="bar" style="--h: 52%"><span>11</span></div>
+                <div class="bar" style="--h: 68%"><span>12</span></div>
+                <div class="bar" style="--h: 74%"><span>13</span></div>
+                <div class="bar" style="--h: 64%"><span>14</span></div>
+                <div class="bar" style="--h: 56%"><span>15</span></div>
+                <div class="bar" style="--h: 62%"><span>16</span></div>
+                <div class="bar" style="--h: 48%"><span>17</span></div>
+                <div class="bar" style="--h: 36%"><span>18</span></div>
+              </div>
+
+              <div class="chart-note">
+                Këshillë: zakonisht më qetë në mëngjes, më e ngarkuar rreth mesditës.
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="contact" class="section">
+        <div class="container">
+          <div class="section-head">
+            <h2>Lokacioni & Kontakti</h2>
+            <p>Veprime të shpejta: dërgo detajet në telefon ose hap udhëzimet menjëherë.</p>
+          </div>
+
+          <div class="contact-grid">
+            <div class="glass contact-card">
+              <div class="contact-lines">
+                <div class="line">
+                  <div class="line-ico" aria-hidden="true">📍</div>
+                  <div>
+                    <div class="line-title">Adresa</div>
+                    <div class="line-sub">Rr. Nebih Gashi, Prishtinë 10000</div>
+                  </div>
+                </div>
+                <div class="line">
+                  <div class="line-ico" aria-hidden="true">📞</div>
+                  <div>
+                    <div class="line-title">Telefoni</div>
+                    <div class="line-sub">
+                      <a class="link" href="tel:+38345777333">+383 45 777 333</a>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="contact-actions">
+                <button class="btn btn--primary" type="button" data-action="send-to-phone">
+                  Dërgo në telefon
+                </button>
+                <a class="btn btn--secondary" href="#" data-directions>Merr udhëzime</a>
+              </div>
+
+              <div class="quick-actions">
+                <button class="qa" type="button" data-action="call">
+                  <span class="qa-ico" aria-hidden="true">☎</span>
+                  <span>Thirr tani</span>
+                </button>
+                <button class="qa" type="button" data-action="save">
+                  <span class="qa-ico" aria-hidden="true">★</span>
+                  <span>Ruaj lokacionin</span>
+                </button>
+                <button class="qa" type="button" data-action="share">
+                  <span class="qa-ico" aria-hidden="true">⤴</span>
+                  <span>Shpërndaje</span>
+                </button>
+              </div>
+            </div>
+
+            <div class="map-wrap glass" aria-label="Map">
+              <iframe
+                title="Harta për Blue Pharm në Prishtinë"
+                loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade"
+                src="https://www.google.com/maps?q=Rr.%20Nebih%20Gashi,%20Prishtin%C3%AB%2010000&output=embed"
+              ></iframe>
+              <div class="map-glow" aria-hidden="true"></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section--soft" aria-label="Afër & lehtësi">
+        <div class="container">
+          <div class="section-head">
+            <h2>Afër & lehtësi</h2>
+            <p>Qasje e lehtë, shërbim i qetë dhe informacione të dobishme.</p>
+          </div>
+
+          <div class="nearby">
+            <article class="near soft-3d" tabindex="0">
+              <div class="near-ico" aria-hidden="true">🅿</div>
+              <div>
+                <div class="near-title">Parkim i lehtë afër</div>
+                <div class="near-sub">Hyrje-dalje e shpejtë kur jeni me nxitim.</div>
+              </div>
+            </article>
+            <article class="near soft-3d" tabindex="0">
+              <div class="near-ico" aria-hidden="true">🚌</div>
+              <div>
+                <div class="near-title">Qasje me transport publik</div>
+                <div class="near-sub">Linje të përshtatshme nëpër Prishtinë.</div>
+              </div>
+            </article>
+            <article class="near soft-3d" tabindex="0">
+              <div class="near-ico" aria-hidden="true">🧾</div>
+              <div>
+                <div class="near-title">Udhëzim i qartë</div>
+                <div class="near-sub">Ju ndihmojmë të zgjidhni me siguri dhe besim.</div>
+              </div>
+            </article>
+            <article class="near soft-3d" tabindex="0">
+              <div class="near-ico" aria-hidden="true">🛍</div>
+              <div>
+                <div class="near-title">Gjërat bazë shpejt</div>
+                <div class="near-sub">Artikuj “merr dhe shko” për kujdes ditor.</div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <footer class="footer">
+        <div class="container footer-inner">
+          <div class="footer-left">
+            <div class="footer-brand">
+              <span class="brand-mark" aria-hidden="true">
+                <span class="brand-orb"></span>
+                <span class="brand-cross"></span>
+              </span>
+              <div>
+                <div class="footer-name">Blue Pharm</div>
+                <div class="footer-sub">Prishtinë • Kujdes i qetë, besim modern</div>
+              </div>
+            </div>
+            <div class="footer-mini">
+              <span>Adresa: Rr. Nebih Gashi, Prishtinë 10000</span>
+              <span>Telefoni: +383 45 777 333</span>
+            </div>
+          </div>
+          <div class="footer-right">
+            <a class="link" href="#services">Shërbimet</a>
+            <a class="link" href="#hours">Orari</a>
+            <a class="link" href="#contact">Kontakti</a>
+          </div>
+        </div>
+      </footer>
+    </main>
+
+ 
+
+    <div class="modal" role="dialog" aria-modal="true" aria-hidden="true" aria-label="Pyet farmacistin" data-chat>
+      <div class="modal-backdrop" data-close-chat></div>
+      <div class="modal-card glass" role="document">
+        <div class="modal-head">
+          <div>
+            <div class="modal-title">Pyet farmacistin</div>
+            <div class="modal-sub" id="chatSub">Pyet për barna dhe përdorim — përgjigje të shpejta dhe informuese (jo diagnozë).</div>
+          </div>
+          <button class="icon-btn icon-btn--x" type="button" aria-label="Mbyll" data-close-chat></button>
+        </div>
+        <div class="chat">
+        
+        </div>
+        <form class="chat-form" data-chat-form>
+          <input
+            class="chat-input"
+            name="message"
+            autocomplete="off"
+            placeholder="Shkruani pyetjen…"
+            aria-label="Mesazhi"
+          />
+          <button class="btn btn--primary" type="submit">Dërgo</button>
+        </form>
+      </div>
+    </div>
+
+    <div class="toast-wrap" aria-live="polite" aria-atomic="true" data-toasts></div>
+
+    <script type="module" src="./ai-client.js"></script>
+    <script src="./script.js"></script>
+  </body>
+</html>
